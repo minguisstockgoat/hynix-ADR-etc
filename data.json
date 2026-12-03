@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T20:28:13+00:00",
+  "updated": "2026-12-03T15:20:51+00:00",
   "ratio": 0.1,
   "symbols": {
     "common": "000660",
@@ -9,29 +9,29 @@
   "common": {
     "source": "naver",
     "krx": {
-      "price": 1265000.0,
-      "prevClose": 1260000.0,
-      "ts": 1796209200,
+      "price": 1332000.0,
+      "prevClose": 1291000.0,
+      "ts": 1796295600,
       "status": "CLOSE",
-      "fluctRatio": 0.4
+      "fluctRatio": 3.18
     },
     "nxt": {
-      "price": 1266000.0,
-      "prevClose": 1260000.0,
-      "ts": 1796209200,
+      "price": 1332000.0,
+      "prevClose": 1291000.0,
+      "ts": 1796295600,
       "session": "AFTER_MARKET",
       "status": "CLOSE",
-      "fluctRatio": 0.48
+      "fluctRatio": 3.18
     },
     "effective": {
       "venue": "KRX",
-      "price": 1265000.0,
-      "prevClose": 1260000.0,
-      "ts": 1796209200
+      "price": 1332000.0,
+      "prevClose": 1291000.0,
+      "ts": 1796295600
     },
-    "price": 1265000.0,
-    "prevClose": 1260000.0,
-    "marketTime": 1796209200,
+    "price": 1332000.0,
+    "prevClose": 1291000.0,
+    "marketTime": 1796295600,
     "currency": "KRW",
     "symbol": "000660",
     "exchange": "KRX",
@@ -39,36 +39,36 @@
   },
   "adr": {
     "symbol": "SKHY",
-    "price": 133.32,
+    "price": 138.505,
     "currency": "USD",
-    "prevClose": 133.98,
-    "marketTime": 1796243285,
+    "prevClose": 131.38,
+    "marketTime": 1796311249,
     "marketState": null,
     "exchange": "NMS",
     "gmtoffset": -18000,
     "tzName": "America/New_York",
-    "sessStart": 1796221800,
-    "sessEnd": 1796245200,
+    "sessStart": 1796308200,
+    "sessEnd": 1796331600,
     "stale": false
   },
   "fx": {
     "symbol": "KRW=X",
-    "price": 1326.23,
+    "price": 1320.69,
     "currency": "KRW",
-    "prevClose": 1328.38,
-    "marketTime": 1796243285,
+    "prevClose": 1326.3,
+    "marketTime": 1796311245,
     "marketState": null,
     "exchange": "CCY",
     "gmtoffset": 0,
     "tzName": "Europe/London",
-    "sessStart": 1796169600,
-    "sessEnd": 1796255940,
+    "sessStart": 1796256000,
+    "sessEnd": 1796342340,
     "stale": false
   },
   "errors": [],
-  "adr_fair_usd": 95.3832,
-  "implied_common_krw": 1768129.84,
-  "disparity_pct": 39.7731,
+  "adr_fair_usd": 100.8564,
+  "implied_common_krw": 1829221.68,
+  "disparity_pct": 37.329,
   "history": [
     {
       "t": "2026-07-12T11:50:41+00:00",
@@ -7888,6 +7888,15 @@
       "fx": 1326.23,
       "fair": 95.3832,
       "disparity": 39.7731
+    },
+    {
+      "t": "2026-12-03T15:20:51+00:00",
+      "common": 1332000.0,
+      "venue": "KRX",
+      "adr": 138.505,
+      "fx": 1320.69,
+      "fair": 100.8564,
+      "disparity": 37.329
     }
   ]
 }
