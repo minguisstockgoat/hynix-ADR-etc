@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T10:04:46+00:00",
+  "updated": "2026-12-08T23:49:21+00:00",
   "ratio": 0.1,
   "symbols": {
     "common": "000660",
@@ -9,40 +9,40 @@
   "common": {
     "source": "naver",
     "krx": {
-      "price": 1258000.0,
-      "prevClose": 1234000.0,
-      "ts": 1796724285,
-      "status": "OPEN",
-      "fluctRatio": 1.94
+      "price": 1270000.0,
+      "prevClose": 1270000.0,
+      "ts": 1796773760,
+      "status": "PREOPEN",
+      "fluctRatio": 0.0
     },
     "nxt": {
-      "price": 1258000.0,
-      "prevClose": 1234000.0,
-      "ts": 1796724285,
-      "session": "AFTER_MARKET",
+      "price": 1243000.0,
+      "prevClose": 1270000.0,
+      "ts": 1796773760,
+      "session": "PRE_MARKET",
       "status": "OPEN",
-      "fluctRatio": 1.94
+      "fluctRatio": -2.13
     },
     "effective": {
-      "venue": "KRX",
-      "price": 1258000.0,
-      "prevClose": 1234000.0,
-      "ts": 1796724285
+      "venue": "NXT",
+      "price": 1243000.0,
+      "prevClose": 1270000.0,
+      "ts": 1796773760
     },
-    "price": 1258000.0,
-    "prevClose": 1234000.0,
-    "marketTime": 1796724285,
+    "price": 1243000.0,
+    "prevClose": 1270000.0,
+    "marketTime": 1796773760,
     "currency": "KRW",
     "symbol": "000660",
-    "exchange": "KRX",
+    "exchange": "NXT",
     "stale": false
   },
   "adr": {
     "symbol": "SKHY",
-    "price": 124.67,
+    "price": 127.75,
     "currency": "USD",
-    "prevClose": 132.32,
-    "marketTime": 1796677200,
+    "prevClose": 124.67,
+    "marketTime": 1796763600,
     "marketState": null,
     "exchange": "NMS",
     "gmtoffset": -18000,
@@ -53,10 +53,10 @@
   },
   "fx": {
     "symbol": "KRW=X",
-    "price": 1320.62,
+    "price": 1318.07,
     "currency": "KRW",
     "prevClose": 1312.5,
-    "marketTime": 1796724284,
+    "marketTime": 1796773757,
     "marketState": null,
     "exchange": "CCY",
     "gmtoffset": 0,
@@ -66,9 +66,9 @@
     "stale": false
   },
   "errors": [],
-  "adr_fair_usd": 95.2583,
-  "implied_common_krw": 1646416.95,
-  "disparity_pct": 30.8758,
+  "adr_fair_usd": 94.3046,
+  "implied_common_krw": 1683834.43,
+  "disparity_pct": 35.4654,
   "history": [
     {
       "t": "2026-07-12T11:50:41+00:00",
@@ -7978,6 +7978,15 @@
       "fx": 1320.62,
       "fair": 95.2583,
       "disparity": 30.8758
+    },
+    {
+      "t": "2026-12-08T23:49:21+00:00",
+      "common": 1243000.0,
+      "venue": "NXT",
+      "adr": 127.75,
+      "fx": 1318.07,
+      "fair": 94.3046,
+      "disparity": 35.4654
     }
   ]
 }
