@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T01:50:34+00:00",
+  "updated": "2026-12-17T04:54:54+00:00",
   "ratio": 0.1,
   "symbols": {
     "common": "000660",
@@ -9,29 +9,29 @@
   "common": {
     "source": "naver",
     "krx": {
-      "price": 1221500.0,
+      "price": 1219000.0,
       "prevClose": 1176000.0,
-      "ts": 1797472234,
+      "ts": 1797483294,
       "status": "OPEN",
-      "fluctRatio": 3.87
+      "fluctRatio": 3.66
     },
     "nxt": {
-      "price": 1221500.0,
+      "price": 1219000.0,
       "prevClose": 1176000.0,
-      "ts": 1797472234,
+      "ts": 1797483294,
       "session": "REGULAR_MARKET",
       "status": "OPEN",
-      "fluctRatio": 3.87
+      "fluctRatio": 3.66
     },
     "effective": {
       "venue": "KRX",
-      "price": 1221500.0,
+      "price": 1219000.0,
       "prevClose": 1176000.0,
-      "ts": 1797472234
+      "ts": 1797483294
     },
-    "price": 1221500.0,
+    "price": 1219000.0,
     "prevClose": 1176000.0,
-    "marketTime": 1797472234,
+    "marketTime": 1797483294,
     "currency": "KRW",
     "symbol": "000660",
     "exchange": "KRX",
@@ -53,10 +53,10 @@
   },
   "fx": {
     "symbol": "KRW=X",
-    "price": 1352.38,
+    "price": 1348.17,
     "currency": "KRW",
     "prevClose": 1354.6,
-    "marketTime": 1797472233,
+    "marketTime": 1797483291,
     "marketState": null,
     "exchange": "CCY",
     "gmtoffset": 0,
@@ -66,9 +66,9 @@
     "stale": false
   },
   "errors": [],
-  "adr_fair_usd": 90.3222,
-  "implied_common_krw": 1735779.73,
-  "disparity_pct": 42.1023,
+  "adr_fair_usd": 90.4189,
+  "implied_common_krw": 1730376.19,
+  "disparity_pct": 41.9505,
   "history": [
     {
       "t": "2026-07-12T11:50:41+00:00",
@@ -8113,6 +8113,15 @@
       "fx": 1352.38,
       "fair": 90.3222,
       "disparity": 42.1023
+    },
+    {
+      "t": "2026-12-17T04:54:54+00:00",
+      "common": 1219000.0,
+      "venue": "KRX",
+      "adr": 128.35,
+      "fx": 1348.17,
+      "fair": 90.4189,
+      "disparity": 41.9505
     }
   ]
 }
