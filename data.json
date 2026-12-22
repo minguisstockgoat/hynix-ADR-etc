@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T05:48:24+00:00",
+  "updated": "2026-12-22T12:59:45+00:00",
   "ratio": 0.1,
   "symbols": {
     "common": "000660",
@@ -9,29 +9,29 @@
   "common": {
     "source": "naver",
     "krx": {
-      "price": 1176000.0,
+      "price": 1170000.0,
       "prevClose": 1247000.0,
-      "ts": 1797918504,
-      "status": "OPEN",
-      "fluctRatio": -5.69
+      "ts": 1797937200,
+      "status": "CLOSE",
+      "fluctRatio": -6.17
     },
     "nxt": {
-      "price": 1176000.0,
+      "price": 1170000.0,
       "prevClose": 1247000.0,
-      "ts": 1797918504,
-      "session": "REGULAR_MARKET",
-      "status": "OPEN",
-      "fluctRatio": -5.69
+      "ts": 1797937200,
+      "session": "AFTER_MARKET",
+      "status": "CLOSE",
+      "fluctRatio": -6.17
     },
     "effective": {
       "venue": "KRX",
-      "price": 1176000.0,
+      "price": 1170000.0,
       "prevClose": 1247000.0,
-      "ts": 1797918504
+      "ts": 1797937200
     },
-    "price": 1176000.0,
+    "price": 1170000.0,
     "prevClose": 1247000.0,
-    "marketTime": 1797918504,
+    "marketTime": 1797937200,
     "currency": "KRW",
     "symbol": "000660",
     "exchange": "KRX",
@@ -53,10 +53,10 @@
   },
   "fx": {
     "symbol": "KRW=X",
-    "price": 1338.83,
+    "price": 1338.22,
     "currency": "KRW",
     "prevClose": 1332.29,
-    "marketTime": 1797918500,
+    "marketTime": 1797944378,
     "marketState": null,
     "exchange": "CCY",
     "gmtoffset": 0,
@@ -66,9 +66,9 @@
     "stale": false
   },
   "errors": [],
-  "adr_fair_usd": 87.8379,
-  "implied_common_krw": 1758820.97,
-  "disparity_pct": 49.5596,
+  "adr_fair_usd": 87.4296,
+  "implied_common_krw": 1758019.61,
+  "disparity_pct": 50.2581,
   "history": [
     {
       "t": "2026-07-12T11:50:41+00:00",
@@ -8248,6 +8248,15 @@
       "fx": 1338.83,
       "fair": 87.8379,
       "disparity": 49.5596
+    },
+    {
+      "t": "2026-12-22T12:59:45+00:00",
+      "common": 1170000.0,
+      "venue": "KRX",
+      "adr": 131.37,
+      "fx": 1338.22,
+      "fair": 87.4296,
+      "disparity": 50.2581
     }
   ]
 }
