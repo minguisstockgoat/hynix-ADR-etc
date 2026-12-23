@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T12:10:45+00:00",
+  "updated": "2026-12-23T19:22:38+00:00",
   "ratio": 0.1,
   "symbols": {
     "common": "000660",
@@ -39,10 +39,10 @@
   },
   "adr": {
     "symbol": "SKHY",
-    "price": 125.34,
+    "price": 126.08,
     "currency": "USD",
-    "prevClose": 131.37,
-    "marketTime": 1797973200,
+    "prevClose": 125.34,
+    "marketTime": 1798053751,
     "marketState": null,
     "exchange": "NMS",
     "gmtoffset": -18000,
@@ -53,10 +53,10 @@
   },
   "fx": {
     "symbol": "KRW=X",
-    "price": 1338.78,
+    "price": 1337.9,
     "currency": "KRW",
     "prevClose": 1336.6,
-    "marketTime": 1798027843,
+    "marketTime": 1798053756,
     "marketState": null,
     "exchange": "CCY",
     "gmtoffset": 0,
@@ -66,9 +66,9 @@
     "stale": false
   },
   "errors": [],
-  "adr_fair_usd": 88.6628,
-  "implied_common_krw": 1678026.85,
-  "disparity_pct": 41.367,
+  "adr_fair_usd": 88.7211,
+  "implied_common_krw": 1686824.32,
+  "disparity_pct": 42.1082,
   "history": [
     {
       "t": "2026-07-12T11:50:41+00:00",
@@ -8293,6 +8293,15 @@
       "fx": 1338.78,
       "fair": 88.6628,
       "disparity": 41.367
+    },
+    {
+      "t": "2026-12-23T19:22:38+00:00",
+      "common": 1187000.0,
+      "venue": "KRX",
+      "adr": 126.08,
+      "fx": 1337.9,
+      "fair": 88.7211,
+      "disparity": 42.1082
     }
   ]
 }
