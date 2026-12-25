@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T11:58:03+00:00",
+  "updated": "2026-12-25T19:05:37+00:00",
   "ratio": 0.1,
   "symbols": {
     "common": "000660",
@@ -53,10 +53,10 @@
   },
   "fx": {
     "symbol": "KRW=X",
-    "price": 1333.22,
+    "price": 1339.17,
     "currency": "KRW",
     "prevClose": 1332.98,
-    "marketTime": 1798199394,
+    "marketTime": 1798223376,
     "marketState": null,
     "exchange": "CCY",
     "gmtoffset": 0,
@@ -66,9 +66,9 @@
     "stale": false
   },
   "errors": [],
-  "adr_fair_usd": 88.1325,
-  "implied_common_krw": 1658925.65,
-  "disparity_pct": 41.1852,
+  "adr_fair_usd": 87.7409,
+  "implied_common_krw": 1666329.23,
+  "disparity_pct": 41.8153,
   "history": [
     {
       "t": "2026-07-12T11:50:41+00:00",
@@ -8383,6 +8383,15 @@
       "fx": 1333.22,
       "fair": 88.1325,
       "disparity": 41.1852
+    },
+    {
+      "t": "2026-12-25T19:05:37+00:00",
+      "common": 1175000.0,
+      "venue": "KRX",
+      "adr": 124.43,
+      "fx": 1339.17,
+      "fair": 87.7409,
+      "disparity": 41.8153
     }
   ]
 }
