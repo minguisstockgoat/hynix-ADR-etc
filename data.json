@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T03:08:50+00:00",
+  "updated": "2026-12-28T05:04:35+00:00",
   "ratio": 0.1,
   "symbols": {
     "common": "000660",
@@ -9,29 +9,29 @@
   "common": {
     "source": "naver",
     "krx": {
-      "price": 1175000.0,
-      "prevClose": 1177000.0,
-      "ts": 1798110000,
-      "status": "CLOSE",
-      "fluctRatio": -0.17
+      "price": 1137000.0,
+      "prevClose": 1178000.0,
+      "ts": 1798434274,
+      "status": "OPEN",
+      "fluctRatio": -3.48
     },
     "nxt": {
-      "price": 1174000.0,
-      "prevClose": 1177000.0,
-      "ts": 1798110000,
-      "session": "AFTER_MARKET",
-      "status": "CLOSE",
-      "fluctRatio": -0.25
+      "price": 1137000.0,
+      "prevClose": 1178000.0,
+      "ts": 1798434274,
+      "session": "REGULAR_MARKET",
+      "status": "OPEN",
+      "fluctRatio": -3.48
     },
     "effective": {
       "venue": "KRX",
-      "price": 1175000.0,
-      "prevClose": 1177000.0,
-      "ts": 1798110000
+      "price": 1137000.0,
+      "prevClose": 1178000.0,
+      "ts": 1798434274
     },
-    "price": 1175000.0,
-    "prevClose": 1177000.0,
-    "marketTime": 1798110000,
+    "price": 1137000.0,
+    "prevClose": 1178000.0,
+    "marketTime": 1798434274,
     "currency": "KRW",
     "symbol": "000660",
     "exchange": "KRX",
@@ -47,28 +47,28 @@
     "exchange": "NMS",
     "gmtoffset": -18000,
     "tzName": "America/New_York",
-    "sessStart": 1798122600,
-    "sessEnd": 1798135200,
+    "sessStart": 1798468200,
+    "sessEnd": 1798491600,
     "stale": false
   },
   "fx": {
     "symbol": "KRW=X",
-    "price": 1332.78,
+    "price": 1336.37,
     "currency": "KRW",
-    "prevClose": 1332.98,
-    "marketTime": 1798235745,
+    "prevClose": 1332.78,
+    "marketTime": 1798434266,
     "marketState": null,
     "exchange": "CCY",
     "gmtoffset": 0,
     "tzName": "Europe/London",
-    "sessStart": 1798156800,
-    "sessEnd": 1798243140,
+    "sessStart": 1798416000,
+    "sessEnd": 1798502340,
     "stale": false
   },
   "errors": [],
-  "adr_fair_usd": 88.1616,
-  "implied_common_krw": 1658378.15,
-  "disparity_pct": 41.1386,
+  "adr_fair_usd": 85.0812,
+  "implied_common_krw": 1662845.19,
+  "disparity_pct": 46.2485,
   "history": [
     {
       "t": "2026-07-12T11:50:41+00:00",
@@ -8410,6 +8410,15 @@
       "fx": 1332.78,
       "fair": 88.1616,
       "disparity": 41.1386
+    },
+    {
+      "t": "2026-12-28T05:04:35+00:00",
+      "common": 1137000.0,
+      "venue": "KRX",
+      "adr": 124.43,
+      "fx": 1336.37,
+      "fair": 85.0812,
+      "disparity": 46.2485
     }
   ]
 }
