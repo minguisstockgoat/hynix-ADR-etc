@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T23:03:46+00:00",
+  "updated": "2026-12-29T04:36:02+00:00",
   "ratio": 0.1,
   "symbols": {
     "common": "000660",
@@ -9,32 +9,32 @@
   "common": {
     "source": "naver",
     "krx": {
-      "price": 1134000.0,
+      "price": 1153500.0,
       "prevClose": 1134000.0,
-      "ts": 1798499026,
-      "status": "PREOPEN",
-      "fluctRatio": 0.0
+      "ts": 1798518962,
+      "status": "OPEN",
+      "fluctRatio": 1.72
     },
     "nxt": {
-      "price": 1144000.0,
+      "price": 1153000.0,
       "prevClose": 1134000.0,
-      "ts": 1798499026,
-      "session": "PRE_MARKET",
+      "ts": 1798518962,
+      "session": "REGULAR_MARKET",
       "status": "OPEN",
-      "fluctRatio": 0.88
+      "fluctRatio": 1.68
     },
     "effective": {
-      "venue": "NXT",
-      "price": 1144000.0,
+      "venue": "KRX",
+      "price": 1153500.0,
       "prevClose": 1134000.0,
-      "ts": 1798499026
+      "ts": 1798518962
     },
-    "price": 1144000.0,
+    "price": 1153500.0,
     "prevClose": 1134000.0,
-    "marketTime": 1798499026,
+    "marketTime": 1798518962,
     "currency": "KRW",
     "symbol": "000660",
-    "exchange": "NXT",
+    "exchange": "KRX",
     "stale": false
   },
   "adr": {
@@ -53,22 +53,22 @@
   },
   "fx": {
     "symbol": "KRW=X",
-    "price": 1338.04,
+    "price": 1332.33,
     "currency": "KRW",
-    "prevClose": 1332.78,
-    "marketTime": 1798499002,
+    "prevClose": 1338.23,
+    "marketTime": 1798518836,
     "marketState": null,
     "exchange": "CCY",
     "gmtoffset": 0,
     "tzName": "Europe/London",
-    "sessStart": 1798416000,
-    "sessEnd": 1798502340,
+    "sessStart": 1798502400,
+    "sessEnd": 1798588740,
     "stale": false
   },
   "errors": [],
-  "adr_fair_usd": 85.4982,
-  "implied_common_krw": 1625450.99,
-  "disparity_pct": 42.0849,
+  "adr_fair_usd": 86.5776,
+  "implied_common_krw": 1618514.48,
+  "disparity_pct": 40.3133,
   "history": [
     {
       "t": "2026-07-12T11:50:41+00:00",
@@ -8437,6 +8437,15 @@
       "fx": 1338.04,
       "fair": 85.4982,
       "disparity": 42.0849
+    },
+    {
+      "t": "2026-12-29T04:36:02+00:00",
+      "common": 1153500.0,
+      "venue": "KRX",
+      "adr": 121.48,
+      "fx": 1332.33,
+      "fair": 86.5776,
+      "disparity": 40.3133
     }
   ]
 }
